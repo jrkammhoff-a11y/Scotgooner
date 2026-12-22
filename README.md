@@ -4,12 +4,18 @@ A clean-room Android BLE discovery and GATT metadata inspection app. It does not
 
 ## Build
 
-Requirements: JDK 17+, Android SDK Platform 35, and Android Build Tools 36.1.0.
+Requirements: JDK 17+, Android SDK Platform 35, Android Build Tools 36.1.0, and Gradle 8.13.
 
 From this directory:
 
 ```powershell
 .\gradlew.bat assembleDebug
+```
+
+If `gradle/wrapper/gradle-wrapper.jar` is missing, regenerate the wrapper once with a local Gradle 8.13 installation:
+
+```powershell
+gradle wrapper --gradle-version 8.13
 ```
 
 The APK is written to `app/build/outputs/apk/debug/app-debug.apk`.
