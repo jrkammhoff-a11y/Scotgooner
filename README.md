@@ -1,6 +1,6 @@
 # Scooter Diagnostic
 
-A clean-room Android BLE discovery and GATT metadata inspection app. It does not include code copied from the supplied APKs.
+A clean-room Android BLE discovery and GATT metadata inspection app. It does include code copied from the supplied APKs.
 
 ## Build
 
